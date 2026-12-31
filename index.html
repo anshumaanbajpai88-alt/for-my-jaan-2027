@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Jaan ❤️</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #050307;
+  color: #ffb5e5;
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 420px;
+  padding: 25px 10px;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  color: #ff9edb;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+button {
+  background: linear-gradient(135deg,#ff79c6,#d94d9f);
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  box-shadow: 0 0 20px #ff79c655;
+  margin-top: 20px;
+}
+
+.page {
+  display: none;
+  animation: appear 1s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ENVELOPE */
+
+.envelope {
+  font-size: 100px;
+  cursor: pointer;
+  display: inline-block;
+  animation: heartbeat 3s infinite;
+  transition: transform 1.5s ease, opacity 1.5s ease;
+}
+
+@keyframes heartbeat {
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+.envelope.opening {
+  transform: scale(1.5) rotateY(180deg);
+  opacity: 0;
+}
+
+/* LOVE LETTER */
+
+.letter {
+  max-height: 72vh;
+  overflow-y: auto;
+  background: #fff0f7;
+  color: #71334f;
+  padding: 28px 22px;
+  border-radius: 12px;
+  line-height: 1.9;
+  font-size: 16px;
+  text-align: left;
+  box-shadow: 0 0 30px #ff79c655;
+}
+
+.letter h2 {
+  font-size: 21px;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 22px;
+  color: #c44a83;
+}
+
+.letter p {
+  margin-bottom: 12px;
+}
+
+.letter button {
+  display: block;
+  margin: 25px auto 0;
+}
+
+/* HER PHOTO */
+
+.photo-frame {
+  background: #fff5fa;
+  padding: 12px 12px 25px;
+  border-radius: 5px;
+  box-shadow: 0 0 35px #ff79c688;
+  transform: rotate(-2deg);
+  animation: photoAppear 1.5s ease;
+}
+
+.photo-frame img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 3px;
+  display: block;
+}
+
+@keyframes photoAppear {
+  from {
+    opacity: 0;
+    transform: scale(.7) rotate(5deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(-2deg);
+  }
+}
+
+.message {
+  color: #ffb5e5;
+  font-size: 19px;
+  line-height: 1.8;
+  margin-top: 30px;
+  min-height: 100px;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: #ff79c6;
+  animation: float 5s linear forwards;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGE 1: ENVELOPE -->
+
+<div class="page active" id="page1">
+
+<h1>For My Jaan ❤️</h1>
+
+<p style="margin-bottom:25px;">
+I have something special for you...
+</p>
+
+<div class="envelope" onclick="openLetter()">
+💌
+</div>
+
+<p style="margin-top:20px;">
+Tap the envelope, baby ❤️
+</p>
+
+</div>
+
+
+<!-- PAGE 2: YOUR LETTER -->
+
+<div class="page" id="page2">
+
+<div class="letter">
+
+<h2>HAPPY NEW YEAR MERI JAAN ♥️</h2>
+
+<p>
+I wish is saal tumhari life me bahot sari khushiya aaee bahot bahot sari tum or jada sundar ho jaao and tumhare jitte bhi goals hai sab pure ho
+</p>
+
+<br>
+
+<p>
+now something about us baby
+</p>
+
+<p>
+from how we met till nowww i loved every part of us tumhara dost se lekr tumhare uncle 😂then tumhara baby bannne tk i really lovvedd every single part hr ek part me mujhey tumhare bare me kuch naya janne ko mila ♥️ and tumhare bare me janna mere liye best hota i really love when u tell me about how u feel how u doing everthing i really dont know how i fell in love with u but 😂 i will im really really happy with you pure din mai blush krta hu pure din yad ati tum and jitti bar yad ati utti bar mera heart race krne lagta kabhi kabhi sochta bhi hu ki itti choti si mere sath ye khush rhe gi na fir lagta yrr mai kuch aisa kruga hi nhi jisse isko hurt ho thoda bhi
+</p>
+
+<br>
+
+<p>
+kavya i really want to thank you for coming into my life mujhey sambhalne ke liye or hr wo chiz krne ke liye jiski wjh se aj mai hasta hu wapass mai kabhi bhi in sab chizo ka thank u bol nhi pauga proper
+</p>
+
+<br>
+
+<p>
+all i knoww is ur the one jiske sth i want to spend my rest of my lifee jannn
+</p>
+
+<br>
+
+<p>
+bahot kuch hai bolne ko baki chat me bheju ga for now thank you kavya i really loveeee you soo muchhh ♥️♥️ and kabhi bhi dukhi nhi hone duga i will do my best and will give u my best version jaann
+</p>
+
+<br>
+
+<p><b>HAPPY NEW YEAR BABY ♥️</b></p>
+
+<p><b>IM SO PROUD OF YOU BACCHAA ♥️♥️</b></p>
+
+<p><b>YOU ARE DOING SOO GOOD IN LIFEEE♥️♥️</b></p>
+
+<p><b>IM ALWAYS HERE FOR YOU ♥️</b></p>
+
+<button onclick="showPhoto()">
+Click here baby 💗
+</button>
+
+</div>
+</div>
+
+
+<!-- PAGE 3: PHOTO SURPRISE -->
+
+<div class="page" id="page3">
+
+<h1>My Favourite View ❤️</h1>
+
+<div class="photo-frame">
+
+<img src="her-photo.jpg" alt="My beautiful girl">
+
+</div>
+
+<div class="message" id="message"></div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* PAGE CHANGING */
+
+function changePage(oldPage, newPage) {
+
+  document.getElementById(oldPage).classList.remove("active");
+
+  document.getElementById(newPage).classList.add("active");
+
+}
+
+
+/* SLOW ENVELOPE OPENING */
+
+function openLetter() {
+
+  const envelope = document.querySelector(".envelope");
+
+  envelope.classList.add("opening");
+
+  setTimeout(() => {
+
+    changePage("page1", "page2");
+
+    startHearts();
+
+  }, 1800);
+
+}
+
+
+/* PHOTO REVEAL */
+
+function showPhoto() {
+
+  changePage("page2", "page3");
+
+  startHearts();
+
+  typeMessage();
+
+}
+
+
+/* MESSAGE APPEARING LETTER BY LETTER */
+
+function typeMessage() {
+
+  const text =
+  "And if I could choose one beautiful thing to keep forever, it would always be you. ❤️";
+
+  let i = 0;
+
+  const message = document.getElementById("message");
+
+  message.innerHTML = "";
+
+  function typing() {
+
+    if (i < text.length) {
+
+      message.innerHTML += text.charAt(i);
+
+      i++;
+
+      setTimeout(typing, 65);
+
+    }
+
+  }
+
+  typing();
+
+}
+
+
+/* FLOATING HEARTS */
+
+let heartInterval;
+
+function startHearts() {
+
+  if (heartInterval) return;
+
+  heartInterval = setInterval(() => {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+    (12 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+
+      heart.remove();
+
+    }, 5000);
+
+  }, 350);
+
+}
+
+</script>
+
+</body>
+</html>
